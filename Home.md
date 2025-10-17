@@ -1,1 +1,2 @@
-Welcome to the api-spec-example wiki!
+## 🧩 Feature Specifications
+- [Store Nearby – Third‐party API Integration Spec](./Store-Nearby-–-Third‐party-API-Integration-Spec)
