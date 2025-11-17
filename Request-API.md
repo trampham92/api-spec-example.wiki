@@ -14,4 +14,4 @@
 | `joinedAt`   | Date        | Thời điểm tạo user              | format: YYYY-MM-DD<br>example: "2025-10-13"                                  | ✅       |
 | `status`     | Enum        | ACTIVE / INACTIVE / PENDING     | type: string<br>enum: [ACTIVE, INACTIVE, PENDING]<br>example: "ACTIVE" | ✅       |   
 | `middleName` | Null        | Giá trị rỗng                    | type: string<br>maxLength: 50<br>nullable: true<br>example: null      | ❌       |
-| `avatarFile` | Binary      | File ảnh đại diện mã hóa        | type: string<br>format: binary<br>maxlength: 5MB                      | ❌       |
+| `avatarFile` | Binary      | File ảnh đại diện mã hóa        | type: string<br>format: binary<br>maxlength: 5MB<br>Allowed types: jpg, png                    | ❌       |
