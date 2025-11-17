@@ -11,7 +11,7 @@
 | `roles`      | Array       | Danh sách vai trò của user      | items: {type: string, enum: [admin, editor, user, viewer]}<br>minItems: 1<br>maxItems: 3<br>example: ["admin", "editor"] | ✅       |
 | `profile`    | Object      | Thông tin hồ sơ                 |                                                                      | ✅       |
 | `profile.address` | Nested Object | Địa chỉ lồng trong profile   |                                                                      | ❌       |
-| `joinedAt`   | Date        | Thời điểm tạo user              | format: date<br>example: "2025-10-13"                                  | ✅       |
+| `joinedAt`   | Date        | Thời điểm tạo user              | format: YYYY-MM-DD<br>example: "2025-10-13"                                  | ✅       |
 | `status`     | Enum        | ACTIVE / INACTIVE / PENDING     | type: string<br>enum: [ACTIVE, INACTIVE, PENDING]<br>example: "ACTIVE" | ✅       |   
 | `middleName` | Null        | Giá trị rỗng                    | type: string<br>maxLength: 50<br>nullable: true<br>example: null      | ❌       |
 | `avatarFile` | Binary      | File ảnh đại diện mã hóa        | type: string<br>format: binary<br>maxlength: 5MB                      | ❌       |
